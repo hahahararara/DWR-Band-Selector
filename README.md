@@ -1,7 +1,7 @@
 # DWR-Band-Selector
 a simple gui for manually selecting cellular frequency bands when using **"D-Link DWR-930m"**, written in python 
 
-it communicates with modem using AT commands through sprd-vcom-driver, which you need to manually compile in order to use this script https://github.com/mohyfahim/sprd-vcom-driver and point the script to the "sprd-at-tty" binary file
+it communicates with modem using AT commands through sprd-vcom-driver, which you need to manually compile in order to use this script github.com/mohyfahim/sprd-vcom-driver and point the script to the "sprd-at-tty" binary file
 
 feel free to fork this script but be very cautious of experimenting with it, sending the wrong AT commands can brick your device (been there done that), however all the AT commands in this script are verified to be safe and they were thoroughly tested on ****"D-Link DWR-930m"****, please note that using it on an untested device can **brick** or **crash** your device
 
