@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""DWR Band Selector: choose which LTE bands a Spreadtrum-based modem may use."""
+"""DWR Band Selector"""
 
 import argparse
 import os
