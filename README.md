@@ -5,4 +5,4 @@ it communicates with modem using AT commands through sprd-vcom-driver, which you
 
 feel free to fork this script but be very cautious of experimenting with it, sending the wrong AT commands can brick your device (been there done that), however all the AT commands in this script are verified to be safe and they were thoroughly tested on ****"D-Link DWR-930m"****, please note that using it on an untested device can **brick** or **crash** your device
 
-bear in mind that this was most vibe-coded by claude
+bear in mind that this was most vibe-coded with claude
